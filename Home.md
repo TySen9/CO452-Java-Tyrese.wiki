@@ -73,8 +73,8 @@ _Screenshots of testing._
 
 There are a few addition that I have noticed that would improve this console application more.
 
-1. Adding a unique identifier.
+1. Adding a unique identifier and allow for sorting and an easier time deleting songs.
 2. With a unique identifier you can then implement a proper way to display the top 5 songs. 
 3. A limitation to this application is that it doesn't save songs that were input while used and keep them in that list.
 4. Another limitation to this is that it does not all close correctly and I would have made it so it closes properly and have the correct errors on all methods.
-5. Allow for sorting and an easier time deleting songs.
+5. Another improvement that could be made is for the application to draw top songs from the real top charts and it could always update to be accurate to those.
